@@ -1,0 +1,11 @@
+import { lemonSqueezySetup } from "@lemonsqueezy/lemonsqueezy.js";
+
+lemonSqueezySetup({ apiKey: process.env.LEMONSQUEEZY_API_KEY });
+
+export const VARIANT_IDS = {
+  viral: process.env.LEMONSQUEEZY_VIRAL_VARIANT_ID,
+  sigma: process.env.LEMONSQUEEZY_SIGMA_VARIANT_ID,
+};
+
+export const STORE_ID = process.env.LEMONSQUEEZY_STORE_ID;
+export const WEBHOOK_SECRET = process.env.LEMONSQUEEZY_WEBHOOK_SECRET;
